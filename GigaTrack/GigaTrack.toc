@@ -1,0 +1,12 @@
+## Interface: 16001
+## Title: GigaTrack
+## Notes: Hunters: an icon appears when your target needs a different Track spell. Click it to track. A minimap button makes a one-key macro. Nothing switches by itself. /gigatrack for options.
+## Author: Hearth & Log Studios
+## Version: 0.5.0
+## IconTexture: Interface\Icons\Ability_Tracking
+## OptionalDeps: AutoTrack
+## SavedVariables: GigaTrackDB
+## SavedVariablesPerCharacter: GigaTrackCharDB
+
+GigaTrack.lua
+Bindings.xml
